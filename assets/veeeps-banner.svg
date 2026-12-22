@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">CHICKF1LE — VEEEPS</title><desc id="desc">A dark futuristic banner with cyan and violet light accents.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b16"/><stop offset=".55" stop-color="#11152a"/><stop offset="1" stop-color="#090d19"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#56e6ff"/><stop offset=".52" stop-color="#8b7bff"/><stop offset="1" stop-color="#d18cff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#5b6dff" stop-opacity=".28"/><stop offset="1" stop-color="#5b6dff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9aa8ff" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1280" height="360" rx="24" fill="url(#bg)"/><rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+<ellipse cx="1000" cy="170" rx="390" ry="270" fill="url(#glow)"/>
+<path d="M0 300 C240 220 390 390 660 270 S1050 160 1280 220" fill="none" stroke="url(#line)" stroke-opacity=".42" stroke-width="2"/>
+<path d="M0 320 C260 240 420 410 690 290 S1080 180 1280 240" fill="none" stroke="#63e6ff" stroke-opacity=".15" stroke-width="1"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="86" y="105" fill="#7cecff" font-size="16" font-weight="700" letter-spacing="5">INDEPENDENT DIGITAL WORKSPACE</text>
+ <text x="80" y="205" fill="#f4f6ff" font-size="82" font-weight="800" letter-spacing="-3">CHICKF1LE</text>
+ <rect x="86" y="235" width="74" height="4" rx="2" fill="url(#line)"/>
+ <text x="86" y="280" fill="#aeb8d5" font-size="22" letter-spacing="2">VEEEPS  /  BUILD • EXPLORE • ITERATE</text>
+ <text x="1190" y="315" text-anchor="end" fill="#7180a8" font-size="13" letter-spacing="3">EST. 2026</text>
+</g>
+<circle cx="1120" cy="90" r="4" fill="#7cecff"/><circle cx="1150" cy="90" r="4" fill="#9b8cff"/><circle cx="1180" cy="90" r="4" fill="#d18cff"/>
+</svg>
